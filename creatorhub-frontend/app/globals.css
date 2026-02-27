@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* Your Brand Palette */
+  --color-brand-yellow: #FFDD00;
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-success: #00C853;
+
+  /* Custom Neubrutalist Shadows */
+  --shadow-neubrutal: 8px 8px 0px 0px #1A1A1A;
+  --shadow-neubrutal-sm: 4px 4px 0px 0px #1A1A1A;
+}
+
+:root {
+  background: white;
+  color: var(--color-brand-charcoal);
+}
